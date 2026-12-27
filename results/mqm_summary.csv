@@ -1,0 +1,4 @@
+system,minor,major,critical,errors,penalty,n_src_words,penalty_per_1000
+marian,0,11,0,11,55,188,292.6
+nllb,2,7,2,11,77,188,409.6
+llm,1,0,0,1,1,188,5.3

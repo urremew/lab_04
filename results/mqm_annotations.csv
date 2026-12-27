@@ -1,0 +1,24 @@
+segment_id,system,error_type,severity,span,comment
+s001,marian,Terminology,major,Саркопания,Искажён термин: требуется «саркопения»
+s001,nllb,Accuracy/Mistranslation,critical,1027%,Потерян диапазон 10–27%: число склеено в 1027%
+s001,nllb,Accuracy/Mistranslation,critical,3037%,Потерян диапазон 30–37%: число склеено в 3037%
+s002,marian,Accuracy/Mistranslation,major,Скриншотный скрининг,«Screening» переведено как «скриншотный скрининг» — искажение смысла
+s003,marian,Terminology,major,саркопсии,Искажён термин: требуется «саркопении»
+s003,nllb,Style,minor,интеграционной модели,Калька: вместо «интегративной модели» использовано «интеграционной»
+s004,marian,Linguistic/Grammar,major,физической результативности,Нарушено согласование и управление: «критерием и физической результативности»
+s004,nllb,Terminology,major,физическая производительность,Термин physical performance передан как «производительность» вместо «работоспособность»
+s005,marian,Terminology,major,Динамометрия ручной работы,Буквальный перевод handgrip dynamometry; требуется «кистевая динамометрия»
+s005,nllb,Terminology,major,Динамометрия за руку,Неточный термин; требуется «кистевая динамометрия»
+s006,marian,Accuracy/Mistranslation,major,индикаторов силы саркопсии,"Severity переведена как «сила», а также искажён термин «саркопения»"
+s006,nllb,Terminology,major,физической производительности,Термин physical performance передан как «производительность»
+s007,marian,Accuracy/Mistranslation,major,Биоэлектрический анализ импульса,Искажён термин BIA: «импеданс» заменён на «анализ импульса»
+s007,nllb,Linguistic/Spelling,major,импидентности,Несуществующее слово/опечатка: требуется «импедансный анализ»
+s008,llm,Audience appropriateness,minor,whole-body,Английский фрагмент оставлен без перевода; для русскоязычного текста требуется «всё тело»
+s009,marian,Terminology,major,Значения динамометрии ручной работы,Буквальный перевод handgrip dynamometry; утрачено слово «пороговые» (cutoff)
+s009,nllb,Accuracy/Mistranslation,major,отключения динамиметрии ручной похват,"Cutoff переведено как «отключение», handgrip — как «похват», плюс опечатка"
+s010,marian,Terminology,major,хрупкий фенотип,Frailty phenotype передано как «хрупкий фенотип» вместо «фенотип старческой астении»
+s010,nllb,Terminology,major,силу рукопожатия,Handgrip strength переведено как «сила рукопожатия»; требуется «сила хвата/кистевая динамометрия»
+s011,marian,Accuracy/Mistranslation,major,масса/высота аппендикулярной мышцы,"Искажена формула: height («рост») передано как «высота», потерян индекс ИАММ"
+s011,nllb,Accuracy/Mistranslation,major,высота мышцы,Искажена формула ASMI: «рост» передан как «высота мышцы»
+s012,marian,Terminology,major,саркопии,Искажён термин: требуется «саркопении»
+s012,nllb,Style,minor,Вопросник SARC-F,"Стилистически неточно: для questionnaire в медицине принято «опросник», а не «вопросник»"
